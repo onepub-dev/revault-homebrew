@@ -1,27 +1,27 @@
 class RevaultApi < Formula
   desc "Stable native API for reVault lockboxes and vaults"
   homepage "https://github.com/onepub-dev/reVault"
-  version "0.6.2"
+  version "0.7.0"
   license :cannot_represent
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/onepub-dev/reVault/releases/download/revault-api-v0.6.2/revault-api-native-0.6.2-macos-aarch64.tar.gz"
-      sha256 "0e25b53ec596cdca24b1042e0fd16133a27e09dda2e5160e889493c72068a527"
+      url "https://github.com/onepub-dev/reVault/releases/download/revault-api-v0.7.0/revault-api-native-0.7.0-macos-aarch64.tar.gz"
+      sha256 "dae622ae2eaf00d6b07a6c37f6c96a09a728ff22414413adeb56f2f1357ecaa8"
     else
-      url "https://github.com/onepub-dev/reVault/releases/download/revault-api-v0.6.2/revault-api-native-0.6.2-macos-x86_64.tar.gz"
-      sha256 "a3a08694cc68ad0f1ad7e06e8f7fc5ce8e6b11c5674e1ba626b9f5268b9ff506"
+      url "https://github.com/onepub-dev/reVault/releases/download/revault-api-v0.7.0/revault-api-native-0.7.0-macos-x86_64.tar.gz"
+      sha256 "a8ebdcc85f8e56c1e81ec2890132d399f8dc9542876ba645bf28aa20c8be0ccc"
     end
   end
 
   on_linux do
     depends_on "dbus"
     if Hardware::CPU.arm?
-      url "https://github.com/onepub-dev/reVault/releases/download/revault-api-v0.6.2/revault-api-native-0.6.2-linux-aarch64-gnu.tar.gz"
-      sha256 "1177a624657650c16a5bb41432007c423a539c4c4a827e7f415ccaa2e5f837e8"
+      url "https://github.com/onepub-dev/reVault/releases/download/revault-api-v0.7.0/revault-api-native-0.7.0-linux-aarch64-gnu.tar.gz"
+      sha256 "353e6eeaf8b4839c94a4bb1287a9d3f4a1a26e9f375be0f58539bb873af9c8bf"
     else
-      url "https://github.com/onepub-dev/reVault/releases/download/revault-api-v0.6.2/revault-api-native-0.6.2-linux-x86_64-gnu.tar.gz"
-      sha256 "028fc5d2f6b6b40e98f38a96cc6479d7e85c03fb44b801bebbe8d000cde9ea3f"
+      url "https://github.com/onepub-dev/reVault/releases/download/revault-api-v0.7.0/revault-api-native-0.7.0-linux-x86_64-gnu.tar.gz"
+      sha256 "205e5004be1df814f318043e95f4c6f435e870090832668e0b42cbeb6bea95c3"
     end
   end
 
